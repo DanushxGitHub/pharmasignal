@@ -1,0 +1,57 @@
+drug,event,a
+ipilimumab,Rash,3157
+ipilimumab,Colitis,3897
+ipilimumab,Pneumonitis,1539
+ipilimumab,Thyroid problems,2296
+ipilimumab,Liver injury,2779
+ipilimumab,Hypophysitis,1604
+ipilimumab,Adrenal insufficiency,1356
+ipilimumab,New-onset diabetes,1181
+nivolumab,Rash,6195
+nivolumab,Colitis,5056
+nivolumab,Pneumonitis,4242
+nivolumab,Thyroid problems,4879
+nivolumab,Liver injury,4948
+nivolumab,Hypophysitis,1572
+nivolumab,Adrenal insufficiency,2165
+nivolumab,New-onset diabetes,2482
+pembrolizumab,Rash,7583
+pembrolizumab,Colitis,4088
+pembrolizumab,Pneumonitis,5246
+pembrolizumab,Thyroid problems,6316
+pembrolizumab,Liver injury,5201
+pembrolizumab,Hypophysitis,915
+pembrolizumab,Adrenal insufficiency,2472
+pembrolizumab,New-onset diabetes,2052
+atezolizumab,Rash,1800
+atezolizumab,Colitis,1361
+atezolizumab,Pneumonitis,1937
+atezolizumab,Thyroid problems,1881
+atezolizumab,Liver injury,2613
+atezolizumab,Hypophysitis,252
+atezolizumab,Adrenal insufficiency,679
+atezolizumab,New-onset diabetes,585
+durvalumab,Rash,789
+durvalumab,Colitis,846
+durvalumab,Pneumonitis,2130
+durvalumab,Thyroid problems,662
+durvalumab,Liver injury,840
+durvalumab,Hypophysitis,140
+durvalumab,Adrenal insufficiency,250
+durvalumab,New-onset diabetes,291
+avelumab,Rash,188
+avelumab,Colitis,115
+avelumab,Pneumonitis,185
+avelumab,Thyroid problems,159
+avelumab,Liver injury,187
+avelumab,Hypophysitis,21
+avelumab,Adrenal insufficiency,70
+avelumab,New-onset diabetes,62
+cemiplimab,Rash,154
+cemiplimab,Colitis,63
+cemiplimab,Pneumonitis,92
+cemiplimab,Thyroid problems,65
+cemiplimab,Liver injury,97
+cemiplimab,Hypophysitis,8
+cemiplimab,Adrenal insufficiency,27
+cemiplimab,New-onset diabetes,24

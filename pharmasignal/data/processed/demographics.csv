@@ -1,0 +1,73 @@
+event,dimension,value,count
+Rash,Age group,0-17,692
+Rash,Age group,18-44,910
+Rash,Age group,45-64,4654
+Rash,Age group,65-74,4046
+Rash,Age group,75+,2355
+Rash,Sex,Male,8407
+Rash,Sex,Female,6604
+Rash,Seriousness,Serious,13719
+Rash,Seriousness,Not serious,2854
+Colitis,Age group,0-17,549
+Colitis,Age group,18-44,550
+Colitis,Age group,45-64,3275
+Colitis,Age group,65-74,3015
+Colitis,Age group,75+,1599
+Colitis,Sex,Male,5940
+Colitis,Sex,Female,4272
+Colitis,Seriousness,Serious,11588
+Colitis,Seriousness,Not serious,210
+Pneumonitis,Age group,0-17,678
+Pneumonitis,Age group,18-44,347
+Pneumonitis,Age group,45-64,2932
+Pneumonitis,Age group,65-74,3731
+Pneumonitis,Age group,75+,2332
+Pneumonitis,Sex,Male,7836
+Pneumonitis,Sex,Female,3781
+Pneumonitis,Seriousness,Serious,13065
+Pneumonitis,Seriousness,Not serious,186
+Thyroid problems,Age group,0-17,690
+Thyroid problems,Age group,18-44,831
+Thyroid problems,Age group,45-64,4052
+Thyroid problems,Age group,65-74,3425
+Thyroid problems,Age group,75+,1714
+Thyroid problems,Sex,Male,5682
+Thyroid problems,Sex,Female,6391
+Thyroid problems,Seriousness,Serious,12709
+Thyroid problems,Seriousness,Not serious,709
+Liver injury,Age group,0-17,363
+Liver injury,Age group,18-44,942
+Liver injury,Age group,45-64,4234
+Liver injury,Age group,65-74,3162
+Liver injury,Age group,75+,1734
+Liver injury,Sex,Male,6654
+Liver injury,Sex,Female,5043
+Liver injury,Seriousness,Serious,13246
+Liver injury,Seriousness,Not serious,213
+Hypophysitis,Age group,0-17,137
+Hypophysitis,Age group,18-44,218
+Hypophysitis,Age group,45-64,936
+Hypophysitis,Age group,65-74,833
+Hypophysitis,Age group,75+,404
+Hypophysitis,Sex,Male,1623
+Hypophysitis,Sex,Female,1105
+Hypophysitis,Seriousness,Serious,2922
+Hypophysitis,Seriousness,Not serious,219
+Adrenal insufficiency,Age group,0-17,421
+Adrenal insufficiency,Age group,18-44,226
+Adrenal insufficiency,Age group,45-64,1537
+Adrenal insufficiency,Age group,65-74,1500
+Adrenal insufficiency,Age group,75+,798
+Adrenal insufficiency,Sex,Male,2842
+Adrenal insufficiency,Sex,Female,2145
+Adrenal insufficiency,Seriousness,Serious,5486
+Adrenal insufficiency,Seriousness,Not serious,20
+New-onset diabetes,Age group,0-17,276
+New-onset diabetes,Age group,18-44,250
+New-onset diabetes,Age group,45-64,1541
+New-onset diabetes,Age group,65-74,1350
+New-onset diabetes,Age group,75+,853
+New-onset diabetes,Sex,Male,2856
+New-onset diabetes,Sex,Female,1989
+New-onset diabetes,Seriousness,Serious,5298
+New-onset diabetes,Seriousness,Not serious,24

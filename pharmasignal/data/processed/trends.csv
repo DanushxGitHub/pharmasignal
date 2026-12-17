@@ -1,0 +1,97 @@
+event,year,count,all_reports
+Rash,2015,254,1187741
+Rash,2016,582,1185999
+Rash,2017,915,1251641
+Rash,2018,1129,1427820
+Rash,2019,1250,1433732
+Rash,2020,1157,1454579
+Rash,2021,1450,1564135
+Rash,2022,1742,1517738
+Rash,2023,1919,1362598
+Rash,2024,2145,1313690
+Rash,2025,2370,1302506
+Rash,2026,1664,1030582
+Colitis,2015,320,1187741
+Colitis,2016,434,1185999
+Colitis,2017,718,1251641
+Colitis,2018,818,1427820
+Colitis,2019,1047,1433732
+Colitis,2020,963,1454579
+Colitis,2021,1073,1564135
+Colitis,2022,1147,1517738
+Colitis,2023,1241,1362598
+Colitis,2024,1448,1313690
+Colitis,2025,1471,1302506
+Colitis,2026,1118,1030582
+Pneumonitis,2015,178,1187741
+Pneumonitis,2016,496,1185999
+Pneumonitis,2017,865,1251641
+Pneumonitis,2018,1218,1427820
+Pneumonitis,2019,1514,1433732
+Pneumonitis,2020,1195,1454579
+Pneumonitis,2021,1285,1564135
+Pneumonitis,2022,1354,1517738
+Pneumonitis,2023,1331,1362598
+Pneumonitis,2024,1466,1313690
+Pneumonitis,2025,1349,1302506
+Pneumonitis,2026,1000,1030582
+Thyroid problems,2015,164,1187741
+Thyroid problems,2016,392,1185999
+Thyroid problems,2017,628,1251641
+Thyroid problems,2018,768,1427820
+Thyroid problems,2019,853,1433732
+Thyroid problems,2020,823,1454579
+Thyroid problems,2021,1078,1564135
+Thyroid problems,2022,1617,1517738
+Thyroid problems,2023,1955,1362598
+Thyroid problems,2024,1986,1313690
+Thyroid problems,2025,1827,1302506
+Thyroid problems,2026,1328,1030582
+Liver injury,2015,235,1187741
+Liver injury,2016,406,1185999
+Liver injury,2017,681,1251641
+Liver injury,2018,836,1427820
+Liver injury,2019,1038,1433732
+Liver injury,2020,1129,1454579
+Liver injury,2021,1341,1564135
+Liver injury,2022,1372,1517738
+Liver injury,2023,1746,1362598
+Liver injury,2024,1577,1313690
+Liver injury,2025,1686,1302506
+Liver injury,2026,1412,1030582
+Hypophysitis,2015,138,1187741
+Hypophysitis,2016,166,1185999
+Hypophysitis,2017,222,1251641
+Hypophysitis,2018,379,1427820
+Hypophysitis,2019,299,1433732
+Hypophysitis,2020,234,1454579
+Hypophysitis,2021,284,1564135
+Hypophysitis,2022,269,1517738
+Hypophysitis,2023,350,1362598
+Hypophysitis,2024,316,1313690
+Hypophysitis,2025,252,1302506
+Hypophysitis,2026,233,1030582
+Adrenal insufficiency,2015,53,1187741
+Adrenal insufficiency,2016,113,1185999
+Adrenal insufficiency,2017,201,1251641
+Adrenal insufficiency,2018,288,1427820
+Adrenal insufficiency,2019,356,1433732
+Adrenal insufficiency,2020,342,1454579
+Adrenal insufficiency,2021,453,1564135
+Adrenal insufficiency,2022,585,1517738
+Adrenal insufficiency,2023,780,1362598
+Adrenal insufficiency,2024,823,1313690
+Adrenal insufficiency,2025,885,1302506
+Adrenal insufficiency,2026,627,1030582
+New-onset diabetes,2015,50,1187741
+New-onset diabetes,2016,157,1185999
+New-onset diabetes,2017,287,1251641
+New-onset diabetes,2018,415,1427820
+New-onset diabetes,2019,499,1433732
+New-onset diabetes,2020,453,1454579
+New-onset diabetes,2021,509,1564135
+New-onset diabetes,2022,559,1517738
+New-onset diabetes,2023,670,1362598
+New-onset diabetes,2024,609,1313690
+New-onset diabetes,2025,674,1302506
+New-onset diabetes,2026,440,1030582

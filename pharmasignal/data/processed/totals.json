@@ -1,0 +1,38 @@
+{
+ "n_total": 16063555,
+ "drug_totals": {
+  "ipilimumab": 39097,
+  "nivolumab": 98303,
+  "pembrolizumab": 107843,
+  "atezolizumab": 39725,
+  "durvalumab": 21565,
+  "avelumab": 4101,
+  "cemiplimab": 2087
+ },
+ "event_totals": {
+  "Rash": 817215,
+  "Colitis": 99808,
+  "Pneumonitis": 64641,
+  "Thyroid problems": 56805,
+  "Liver injury": 182212,
+  "Hypophysitis": 3956,
+  "Adrenal insufficiency": 14035,
+  "New-onset diabetes": 111418
+ },
+ "class_total": 277199,
+ "class_events": {
+  "Rash": 16577,
+  "Colitis": 11798,
+  "Pneumonitis": 13251,
+  "Thyroid problems": 13419,
+  "Liver injury": 13459,
+  "Hypophysitis": 3142,
+  "Adrenal insufficiency": 5506,
+  "New-onset diabetes": 5322
+ },
+ "period": [
+  "20150101",
+  "20261231"
+ ],
+ "collected": "2026-12-11 12:01:12"
+}
